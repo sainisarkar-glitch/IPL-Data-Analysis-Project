@@ -1,0 +1,21 @@
+match_id,season,date,team1,team2,venue,toss_winner,toss_decision,winner,result_margin,player_of_match
+1,2023,2023-03-31,CSK,GT,Narendra Modi Stadium,GT,field,GT,5,Shubman Gill
+2,2023,2023-04-01,PBKS,KKR,IS Bindra Stadium,KKR,field,PBKS,7,Arshdeep Singh
+3,2023,2023-04-02,LSG,DC,Ekana Stadium,DC,field,LSG,50,Kyle Mayers
+4,2023,2023-04-02,SRH,RR,Rajiv Gandhi Stadium,SRH,field,RR,72,Yuzvendra Chahal
+5,2023,2023-04-03,RCB,MI,M Chinnaswamy Stadium,RCB,field,RCB,8,Faf du Plessis
+6,2023,2023-04-04,DC,GT,Arun Jaitley Stadium,GT,field,GT,6,Sai Sudharsan
+7,2023,2023-04-05,RR,PBKS,Barsapara Stadium,RR,field,PBKS,5,Nathan Ellis
+8,2023,2023-04-06,KKR,RCB,Eden Gardens,RCB,field,KKR,81,Shardul Thakur
+9,2023,2023-04-07,LSG,SRH,Ekana Stadium,SRH,bat,LSG,5,Krunal Pandya
+10,2023,2023-04-08,RR,DC,Barsapara Stadium,DC,field,RR,57,Yashasvi Jaiswal
+11,2023,2023-04-08,MI,CSK,Wankhede Stadium,CSK,field,CSK,7,Ajinkya Rahane
+12,2023,2023-04-09,GT,KKR,Narendra Modi Stadium,GT,bat,KKR,3,Rinku Singh
+13,2023,2023-04-09,SRH,PBKS,Rajiv Gandhi Stadium,SRH,field,SRH,8,Shikhar Dhawan
+14,2023,2023-04-10,RCB,LSG,M Chinnaswamy Stadium,LSG,field,LSG,1,Nicholas Pooran
+15,2023,2023-04-11,DC,MI,Arun Jaitley Stadium,MI,field,MI,6,Rohit Sharma
+16,2023,2023-04-12,CSK,RR,MA Chidambaram Stadium,CSK,field,RR,3,Ravichandran Ashwin
+17,2023,2023-04-13,PBKS,GT,IS Bindra Stadium,GT,field,GT,6,Shubman Gill
+18,2023,2023-04-14,KKR,SRH,Eden Gardens,KKR,field,SRH,23,Harry Brook
+19,2023,2023-04-15,RCB,DC,M Chinnaswamy Stadium,DC,field,RCB,23,Virat Kohli
+20,2023,2023-04-15,LSG,PBKS,Ekana Stadium,PBKS,field,PBKS,2,Sikandar Raza
